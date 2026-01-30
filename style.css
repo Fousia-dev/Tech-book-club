@@ -1,0 +1,169 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Courier New', monospace;
+}
+
+body {
+    margin: 0;
+    background: hsl(0, 0%, 99%);
+    color: #1f2d2f;
+}
+
+/* NAV */
+.nav {
+    padding: 20px 60px;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    background: #f6f2ec;
+    padding: 60px;
+}
+
+.hero-inner {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    line-height: 1.6;
+    max-width: 420px;
+}
+
+.btn-outline {
+    margin-top: 20px;
+    padding: 12px 26px;
+    border: 2px solid #d9dddf;
+    background: transparent;
+    cursor: pointer;
+}
+
+.social-proof {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.hero-img img {
+    width: 360px;
+    border-radius: 20px;
+}
+
+/* FEATURES */
+.feature {
+    max-width: 1100px;
+    margin: 80px auto;
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+.feature.reverse {
+    flex-direction: row-reverse;
+}
+
+.feature img {
+    width: 340px;
+    border-radius: 20px;
+}
+
+.feature-text h2 {
+    font-size: 32px;
+}
+
+.checklist {
+    list-style: none;
+    padding: 0;
+}
+
+.checklist li::before {
+    content: "☑ ";
+}
+
+/* JOURNEY */
+.journey {
+    background: #e9e2da;
+    padding: 60px;
+    text-align: center;
+}
+
+.journey-content {
+    max-width: 1100px;
+    margin: 0 auto; /*center horizontally*/
+    padding: 0 20px; /*left right gap*/
+    text-align: center;
+}
+.steps {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+}
+
+.step span {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+/* PRICING */
+.pricing {
+    padding: 60px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+    background: #f6f2ec;
+    padding: 30px;
+    width: 260px;
+    border: 2px solid #1f2d2f;
+}
+
+.featured {
+    background: #e9e2da;
+}
+
+.price {
+    font-size: 28px;
+}
+
+.btn-dark {
+    background: #1f2d2f;
+    color: white;
+    padding: 10px;
+    width: 100%;
+    border: none;
+}
+
+/* TESTIMONIAL */
+.testimonial {
+    text-align: center;
+    padding: 60px;
+    font-style: italic;
+}
+
+/* CTA */
+.cta {
+    background: #0f2a3f;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.cta .light {
+    border-color: white;
+    color: white;
+}
